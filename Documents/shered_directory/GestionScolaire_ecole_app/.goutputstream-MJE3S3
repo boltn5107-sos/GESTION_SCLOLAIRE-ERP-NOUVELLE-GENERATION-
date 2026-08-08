@@ -1,0 +1,26 @@
+python main.py                              
+Traceback (most recent call last):
+  File "/media/sf_shered_directory/GestionScolaire_ecole_app/main.py", line 138, in <module>
+    lancer_application()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/media/sf_shered_directory/GestionScolaire_ecole_app/main.py", line 130, in lancer_application
+    app = Application()
+  File "/media/sf_shered_directory/GestionScolaire_ecole_app/main.py", line 38, in __init__
+    self._construire_barre_laterale()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/media/sf_shered_directory/GestionScolaire_ecole_app/main.py", line 80, in _construire_barre_laterale
+    btn = ctk.CTkButton(
+        barre, text=texte, image=icons.icone(nom_icone, 20, theme.BLANC_CASSE),
+    ...<4 lines>...
+        command=lambda c=cle: self.afficher_vue(c),
+    )
+  File "/home/kali_ia/venvs/gestion_scolaire/lib/python3.13/site-packages/customtkinter/windows/widgets/ctk_button.py", line 52, in __init__
+    super().__init__(master=master, bg_color=bg_color, width=width, height=height, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali_ia/venvs/gestion_scolaire/lib/python3.13/site-packages/customtkinter/windows/widgets/core_widget_classes/ctk_base_class.py", line 46, in __init__
+    check_kwargs_empty(kwargs, raise_error=True)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali_ia/venvs/gestion_scolaire/lib/python3.13/site-packages/customtkinter/windows/widgets/utility/utility_functions.py", line 18, in check_kwargs_empty
+    raise ValueError(f"{list(kwargs_dict.keys())} are not supported arguments. Look at the documentation for supported arguments.")
+ValueError: ['gap'] are not supported arguments. Look at the documentation for supported arguments.
+
